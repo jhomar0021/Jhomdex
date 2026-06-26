@@ -358,10 +358,10 @@ function renderCards(dataArray, targetGridId, mediaType, appendMode = false) {
     grid.append(`
             <a href="#title-deck?id=${item.id}&type=${mediaType === "manhwa" ? "manga" : mediaType}" target="_blank" class="group relative bg-[#0b0d19]/90 border border-white/20 hover:border-[#ff2a74] transition-all duration-300 rounded-sm overflow-hidden flex flex-col h-full hover:-translate-y-1 shadow-lg">
                 <div class="w-full h-44 cyber-matrix-loader relative overflow-hidden">
-                    <img src="${thumbImg}" 
-                         loading="lazy" 
-                         onload="this.classList.remove('opacity-0'); this.parentElement.classList.remove('cyber-matrix-loader')" 
-                         class="w-full h-full object-cover group-hover:scale-105 opacity-0 transition-all duration-500 relative z-10" 
+                    <img src="${thumbImg}"
+                         loading="lazy"
+                         onload="this.classList.remove('opacity-0'); this.parentElement.classList.remove('cyber-matrix-loader')"
+                         class="w-full h-full object-cover group-hover:scale-105 opacity-0 transition-all duration-500 relative z-10"
                          alt="${titleText}">
                     <div class="absolute top-2 left-2 bg-black text-white text-[9px] font-black px-1.5 py-0.5 border border-white/40 z-20">
                         ${score}
@@ -572,7 +572,7 @@ async function loadIsolatedTitleDeck(id, type) {
                 <div class="w-full md:w-64 h-96 flex-shrink-0 border-4 border-white shadow-xl bg-black overflow-hidden relative">
                     <img src="${attr.posterImage?.large || "https://placehold.co/400x600?text=Missing+Cover"}" class="w-full h-full object-cover" alt="Poster Image">
                 </div>
-                
+
                 <div class="flex-grow space-y-6">
                     <div class="space-y-2">
                         <span class="text-[10px] font-mono tracking-widest text-[#00f0ff] uppercase block">// SYSTEM MANIFEST RECORD: ID_${payload.data.id}</span>

@@ -22,6 +22,27 @@ body {
   border: 3px solid #fff;
 }
 
+.load-more-btn {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: transparent;
+  border: 2px solid #00f0ff;
+  color: #00f0ff;
+  text-align: center;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.load-more-btn:hover {
+  background: #00f0ff;
+  color: #0b0d19;
+}
+
 .anime-shadow-cyan {
   box-shadow: 6px 6px 0px #00f0ff;
   border: 3px solid #fff;
