@@ -1,0 +1,196 @@
+.bg-state-alpha,
+.bg-state-beta {
+  background:
+    linear-gradient(rgba(241, 29, 227, 0.13), rgba(10, 42, 221, 0.13)),
+    url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXFvaHd2bnJobTFyZW93b2EyM3k2NDl1ZHl5aW5yZmh0aHk1dXdnYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/DGsDLr9nyz2LkVgKFs/giphy.gif")
+      no-repeat center center fixed !important;
+  background-size: cover !important;
+}
+
+body {
+  font-family: "Space Grotesk", sans-serif;
+  background:
+    linear-gradient(rgba(255, 1, 145, 0.623), rgba(248, 4, 16, 0.671)),
+    url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXFvaHd2bnJobTFyZW93b2EyM3k2NDl1ZHl5aW5yZmh0aHk1dXdnYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/DGsDLr9nyz2LkVgKFs/giphy.gif")
+      no-repeat center center fixed;
+  background-size: cover;
+  color: #f3f4f6;
+}
+
+.anime-shadow {
+  box-shadow: 6px 6px 0px #ff2a74;
+  border: 3px solid #fff;
+}
+
+.anime-shadow-cyan {
+  box-shadow: 6px 6px 0px #00f0ff;
+  border: 3px solid #fff;
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.skeleton-pulse {
+  animation: pulseGlow 1.5s infinite ease-in-out;
+}
+
+/* Cyberpunk Terminal Loader Background */
+.cyber-matrix-loader {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 240, 255, 0.05) 0%,
+      rgba(255, 42, 116, 0.05) 100%
+    ),
+    #0b0d19;
+  position: relative;
+  overflow: hidden;
+}
+
+.cyber-matrix-loader::after {
+  content: "SYSTEM LOADING DATA_STREAM... // LOG_INDEX_";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: monospace;
+  font-size: 8px;
+  font-weight: bold;
+  color: #00f0ff;
+  opacity: 0.7;
+  letter-spacing: 1px;
+  animation: pulseGlow 1s infinite ease-in-out;
+}
+
+/* ==========================================================================
+   Streamlined Developer-Credit Footer Customizations
+   ========================================================================== */
+footer {
+  background-color: var(--primary-deep);
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+/* Force headings to align cleanly with your brand parameters */
+footer h4,
+footer h5 {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Smooth color shifts for the link arrays */
+.footer-link {
+  color: #94a3b8;
+  text-decoration: none;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+  display: inline-block;
+}
+
+.footer-link:hover {
+  color: var(--coral-gold);
+  transform: translateX(3px);
+}
+
+/* Social Circular Badges Configuration */
+.social-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 0.95rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.social-circle:hover {
+  background: var(--coral-gold);
+  color: var(--primary-deep);
+  transform: translateY(-3px);
+}
+
+/* Light opacity tint formatting for text-muted variants in dark themes */
+.text-light-emphasis {
+  color: #94a3b8 !important;
+  line-height: 1.6;
+}
+
+/* Clean, crisp styling for border rules separating content */
+.border-secondary {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* ==========================================================================
+   Streamlined Developer-Credit Footer Customizations
+   ========================================================================== */
+footer {
+  background-color: var(--primary-deep);
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+/* Force headings to align cleanly with your brand parameters */
+footer h4,
+footer h5 {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Smooth color shifts for the link arrays */
+.footer-link {
+  color: #94a3b8;
+  text-decoration: none;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+  display: inline-block;
+}
+
+.footer-link:hover {
+  color: var(--coral-gold);
+  transform: translateX(3px);
+}
+
+/* Social Circular Badges Configuration */
+.social-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 0.95rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.social-circle:hover {
+  background: var(--coral-gold);
+  color: var(--primary-deep);
+  transform: translateY(-3px);
+}
+
+/* Light opacity tint formatting for text-muted variants in dark themes */
+.text-light-emphasis {
+  color: #94a3b8 !important;
+  line-height: 1.6;
+}
+
+/* Clean, crisp styling for border rules separating content */
+.border-secondary {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}

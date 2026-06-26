@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JhomDex || Anime | Manga | Manhwa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght=400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+
+</head>
+
+<body class="overflow-x-hidden min-h-screen">
+
+    <nav class="border-b-4 border-white bg-[#111424] sticky top-0 z-50 px-4 py-3 shadow-xl">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 md:gap-0">
+
+            <a href="#home">
+                <img class="max-h-[50px] md:max-h-[80px] border-2 border-white"
+                    src="https://cdn.discordapp.com/attachments/1519584018595713094/1520147374767476788/b2f86e93-7138-4672-95f0-35075c6c50e5.png?ex=6a402311&is=6a3ed191&hm=72b79629be8fc53d7c04f2a1ab2fd3336b161bf0671903563bd45d7ac74fac61&"
+                    alt="Logo">
+            </a>
+
+            <div
+                class="flex flex-wrap justify-center gap-4 md:gap-6 font-bold text-xs md:text-sm tracking-wider uppercase">
+                <a href="#home" class="hover:text-[#00f0ff] transition-colors">Home</a>
+                <a href="#full-list?type=anime" class="hover:text-[#ff2a74] transition-colors">Anime</a>
+                <a href="#full-list?type=manga" class="hover:text-[#ff2a74] transition-colors">Manga</a>
+                <a href="#full-list?type=manhwa" class="hover:text-[#ff2a74] transition-colors">Manhwa</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SPA VIEW CONTAINMENT INTERFACE -->
+    <main class="py-8 px-4 max-w-7xl mx-auto space-y-12">
+
+        <!-- ================= VIEW: HOME ================= -->
+        <section id="view-home" class="app-view space-y-12">
+            <!-- Hero Component Slider -->
+            <div id="hero-carousel"
+                class="relative w-full h-[500px] md:h-[400px] bg-[#111424] anime-shadow overflow-hidden rounded-sm">
+                <div id="carousel-track" class="w-full h-full relative"></div>
+
+                <div class="absolute bottom-4 left-6 flex gap-2 z-30" id="carousel-indicators"></div>
+                <div class="absolute bottom-4 right-4 flex gap-2 z-30">
+                    <button id="prev-slide"
+                        class="bg-white text-black p-2 font-bold border-2 border-black hover:bg-[#ff2a74] hover:text-white transition-all"><i
+                            class="fas fa-chevron-left"></i></button>
+                    <button id="next-slide"
+                        class="bg-white text-black p-2 font-bold border-2 border-black hover:bg-[#00f0ff] transition-all"><i
+                            class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Anime Grid Component -->
+            <div class="bg-[#111424]/90 border-2 border-white p-6 backdrop-blur-md rounded-sm">
+                <div class="flex justify-between items-end border-b-2 border-white/20 pb-3 mb-6">
+                    <h2
+                        class="text-2xl font-black uppercase tracking-tight italic bg-[#00f0ff] text-black px-4 py-0.5 transform -skew-x-6">
+                        🔥 Top Anime Network</h2>
+                    <a href="#full-list?type=anime" class="font-bold underline text-xs hover:text-[#ff2a74]">View
+                        Preloaded
+                        List</a>
+                </div>
+                <div id="top-anime-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6"></div>
+            </div>
+
+            <!-- Manga Grid Component -->
+            <div class="bg-[#111424]/90 border-2 border-white p-6 backdrop-blur-md rounded-sm">
+                <div class="flex justify-between items-end border-b-2 border-white/20 pb-3 mb-6">
+                    <h2
+                        class="text-2xl font-black uppercase tracking-tight italic bg-[#ff2a74] text-white px-4 py-0.5 transform -skew-x-6">
+                        📖 Top Manga Scrolls</h2>
+                    <a href="#full-list?type=manga" class="font-bold underline text-xs hover:text-[#00f0ff]">View
+                        Preloaded
+                        List</a>
+                </div>
+                <div id="top-manga-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6"></div>
+            </div>
+
+            <!-- Manhwa Grid Component -->
+            <div class="bg-[#111424]/90 border-2 border-white p-6 backdrop-blur-md rounded-sm">
+                <div class="flex justify-between items-end border-b-2 border-white/20 pb-3 mb-6">
+                    <h2
+                        class="text-2xl font-black uppercase tracking-tight italic bg-white text-black px-4 py-0.5 transform -skew-x-6">
+                        ⚡ Top Manhwa Webtoons</h2>
+                    <a href="#full-list?type=manhwa" class="font-bold underline text-xs hover:text-[#ff2a74]">View
+                        Preloaded
+                        List</a>
+                </div>
+                <div id="top-manhwa-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6"></div>
+            </div>
+
+            <!-- Fresh Releases Drop-Grid -->
+            <div class="bg-[#111424]/90 border-2 border-white p-6 backdrop-blur-md rounded-sm space-y-6">
+                <div
+                    class="flex flex-col sm:flex-row justify-between items-start sm:items-end border-b-2 border-white/20 pb-3 gap-4">
+                    <h2
+                        class="text-2xl font-black uppercase tracking-tight italic bg-yellow-400 text-black px-4 py-0.5 transform -skew-x-6 inline-block">
+                        🚀 Fresh Additions</h2>
+                    <div class="flex items-center gap-2 bg-[#0b0d19] px-3 py-1 border border-white/20">
+                        <label for="releases-genre-filter" class="text-[9px] font-bold text-gray-400 uppercase">Release
+                            Genre:</label>
+                        <select id="releases-genre-filter"
+                            class="bg-transparent text-[11px] font-black text-yellow-400 outline-none cursor-pointer uppercase">
+                            <!-- Populated via system engine -->
+                        </select>
+                    </div>
+                </div>
+                <div id="new-releases-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 min-h-[240px]">
+                </div>
+                <div class="flex justify-center pt-4" id="releases-pagination-zone">
+                    <button id="load-more-releases"
+                        class="bg-transparent text-white border-2 border-white px-6 py-2 text-xs font-black uppercase tracking-widest hover:bg-yellow-400 hover:text-black hover:border-yellow-400 transition-all shadow-[4px_4px_0px_#fff] rounded-sm cursor-pointer">
+                        Load More Releases +
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= VIEW: PRELOADED ARCHIVE LIST ================= -->
+        <section id="view-full-list"
+            class="app-view hidden bg-[#111424]/95 border-2 border-white p-6 rounded-sm backdrop-blur-md">
+            <div class="mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                <button onclick="window.location.hash='#home'"
+                    class="font-black text-[10px] uppercase bg-white text-black px-4 py-1.5 border-2 border-black hover:bg-[#ff2a74] hover:text-white transition-all shadow-[3px_3px_0px_#00f0ff] cursor-pointer">
+                    ← Return to Home Deck
+                </button>
+                <div class="flex items-center gap-2 bg-[#0b0d19] px-3 py-1 border border-white/20">
+                    <label for="genre-selector" class="text-[10px] font-bold text-gray-400 uppercase">Filter
+                        Genre:</label>
+                    <select id="genre-selector"
+                        class="bg-transparent text-xs font-black text-[#00f0ff] outline-none cursor-pointer uppercase">
+                        <!-- Populated dynamically -->
+                    </select>
+                </div>
+            </div>
+            <div class="border-b-4 border-white pb-2 mb-8">
+                <h2 id="list-title"
+                    class="text-3xl font-black uppercase tracking-tight italic bg-[#ff2a74] text-white px-4 py-0.5 inline-block transform -skew-x-6">
+                    Preloaded Array</h2>
+            </div>
+            <div id="full-list-grid"
+                class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 min-h-[400px]"></div>
+        </section>
+
+        <!-- ================= VIEW: ISOLATED STANDALONE DEEP DETAILS (NEW TAB TARGET) ================= -->
+        <section id="view-title-deck" class="app-view hidden min-h-screen pt-4 pb-12">
+            <div id="deck-loading-placeholder"
+                class="text-center py-24 text-xs font-mono uppercase text-[#00f0ff] tracking-widest animate-pulse">
+                [ // INITIALIZING MATRIX ACCESS... DOWNLOADING ALL RECORD METRICS ]
+            </div>
+            <div id="deck-data-root" class="hidden space-y-8 relative z-10">
+                <!-- Data layout mounts dynamically here via JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Streamlined Developer Showcase Footer -->
+    <footer class="border-t border-white/10 bg-[#0e111f] text-gray-400 py-12 px-6 mt-16 text-sm">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- COLUMN 1: BRAND, CREDIT, & SOCIALS -->
+            <div class="space-y-4">
+                <div class="text-xl font-black text-white tracking-tight">
+                    JhomDex <span class="text-[#ff2a74]">//</span>
+                </div>
+                <p class="text-xs leading-relaxed max-w-sm">
+                    A premium single-page metrics tracker dashboard built to organize anime, manga, and manhwa
+                    libraries.
+                    Crafted with dedication by <span class="text-white font-semibold">Jhomar R. Altesin</span>.
+                </p>
+                <div class="flex gap-4 pt-2">
+                    <a href="https://facebook.com/altesin.jhom" target="_blank"
+                        class="text-gray-400 hover:text-[#00f0ff] transition-colors text-lg" title="Facebook Profile">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://github.com/jhomar0021" target="_blank"
+                        class="text-gray-400 hover:text-[#ff2a74] transition-colors text-lg" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#"
+                        onclick="navigator.clipboard.writeText('jhom_02165'); alert('Discord username copied!'); return false;"
+                        class="text-gray-400 hover:text-[#ff2a74] transition-colors text-lg" title="Discord">
+                        <i class="fab fa-discord"></i></a>
+                    <a href="https://www.instagram.com/jhom2749/" target="_blank"
+                        class="text-gray-400 hover:text-[#ff2a74] transition-colors text-lg" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" target="_blank" class="text-gray-400 hover:text-[#00f0ff] transition-colors text-lg"
+                        title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- COLUMN 2: QUICK TERMINAL NAVIGATION LINKS -->
+            <div class="space-y-4">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-white">Quick Navigation</h4>
+                <ul class="space-y-2 text-xs">
+                    <li>
+                        <a href="#home" class="hover:text-white transition-colors flex items-center gap-2">
+                            <span class="text-[#ff2a74] font-bold">▪</span> Home Dashboard
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#full-list?type=anime"
+                            class="hover:text-white transition-colors flex items-center gap-2">
+                            <span class="text-[#00f0ff] font-bold">▪</span> Anime Network Array
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#full-list?type=manga"
+                            class="hover:text-white transition-colors flex items-center gap-2">
+                            <span class="text-yellow-400 font-bold">▪</span> Manga Library Database
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#full-list?type=manhwa"
+                            class="hover:text-white transition-colors flex items-center gap-2">
+                            <span class="text-white font-bold">▪</span> Manhwa Webtoon Feed
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 3: DEVELOPER WORK ENGAGEMENT DETAILS -->
+            <div class="space-y-4">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-white">Hire The Developer</h4>
+                <p class="text-xs leading-relaxed">
+                    Need a high-performance single-page app, clean frontend layout, or interactive web system built from
+                    scratch? Let's connect.
+                </p>
+                <div class="space-y-2 text-xs pt-1">
+                    <div class="flex items-center gap-3">
+                        <i class="fas fa-envelope text-[#ff2a74] w-4"></i>
+                        <a href="mailto:jhomar.altesin@gmai.com"
+                            class="hover:text-white transition-colors">jhomar.altesin@gmail.com</a>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fas fa-globe text-[#00f0ff] w-4"></i>
+                        <span class="text-gray-500">Available for Freelance Projects</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RE-BALANCED BOTTOM LINE -->
+        <div
+            class="max-w-7xl mx-auto border-t border-white/5 mt-10 pt-6 flex flex-col sm:flex-row justify-between text-[11px] text-gray-500 font-mono tracking-wide">
+            <div>© 2026 JhomDex ENGINE. CORE SECURE.</div>
+            <div class="mt-2 sm:mt-0">DESIGN BY JHOMAR R. ALTESIN</div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
